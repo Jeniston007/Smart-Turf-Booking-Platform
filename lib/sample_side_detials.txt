@@ -1,0 +1,12 @@
+ side  menu list
+1)Overview
+2)Turf Management
+3)User Permissions 
+4)Action
+5)Notifcations
+6)Marking/Promotion
+7)Finacial Dashboard
+8)Booking
+9)settings
+10)Help/Suppout
+11)Logout
